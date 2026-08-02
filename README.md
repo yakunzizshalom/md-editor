@@ -19,6 +19,24 @@ Fast, zero-dependency browser-based Markdown editor with real-time side-by-side 
 
 ---
 
+## 🏗️ Markdown Parsing & Rendering Pipeline
+
+```mermaid
+graph TD
+    A["Raw User Markdown Input"] --> B["Live Keypress Listener & Debounce Buffer"]
+    
+    B --> C["GitHub Flavored Markdown (GFM) Lexer"]
+    C --> D["AST Token Generator & HTML Sanitizer"]
+    
+    D --> E["Side-by-Side Live Preview Pane"]
+    D --> F["Code Block Syntax Highlighting Engine"]
+    
+    E --> G["One-Click HTML / MD Exporter"]
+    F --> G
+```
+
+---
+
 ## 💻 Features
 
 - ⚡ **Real-Time Live Preview**: Instantly renders GitHub Flavored Markdown (GFM) as you type.
